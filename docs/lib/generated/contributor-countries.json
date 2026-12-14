@@ -117,15 +117,6 @@
     ]
   },
   {
-    "code": "PL",
-    "count": 3,
-    "logins": [
-      "sergeyklay",
-      "SzymonCogiel",
-      "theluckystrike"
-    ]
-  },
-  {
     "code": "SG",
     "count": 3,
     "logins": [
@@ -151,19 +142,19 @@
     ]
   },
   {
-    "code": "HK",
-    "count": 2,
-    "logins": [
-      "lorenzozanee",
-      "remote-controlled-man"
-    ]
-  },
-  {
     "code": "PK",
     "count": 2,
     "logins": [
       "SYED-M-HUSSAIN",
       "ishtiaq-ahmed-dev"
+    ]
+  },
+  {
+    "code": "PL",
+    "count": 2,
+    "logins": [
+      "sergeyklay",
+      "SzymonCogiel"
     ]
   },
   {
@@ -214,6 +205,13 @@
     "count": 1,
     "logins": [
       "AbdoAlshoki2"
+    ]
+  },
+  {
+    "code": "HK",
+    "count": 1,
+    "logins": [
+      "remote-controlled-man"
     ]
   },
   {
